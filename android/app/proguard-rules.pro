@@ -1,0 +1,5 @@
+-keep class com.k2fsa.sherpa.onnx.** { *; }
+-keepclassmembers class com.k2fsa.sherpa.onnx.** { *; }
+-keep class com.nammahisab.nammahisab.voice.** { *; }
+-keep class com.nammahisab.nammahisab.pos.** { *; }
+-keep class com.nammahisab.nammahisab.MainActivity { *; }

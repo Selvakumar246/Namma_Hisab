@@ -1,0 +1,14 @@
+node_modules
+venv
+.venv
+**/.venv
+**/__pycache__
+.git
+.env
+**/.env
+build
+dist
+.dart_tool
+.idea
+android/.gradle
+models_bundle

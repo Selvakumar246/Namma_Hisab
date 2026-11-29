@@ -1,0 +1,32 @@
+▁HE Y ▁HIS A B @Hey_Hisab
+▁HE Y ▁HI S A B @Hey_Hisab
+▁HE Y ▁HI ▁SA B @Hey_Hisab
+▁HA Y ▁HIS A B @Hey_Hisab
+▁HE Y ▁IS A B @Hey_Hisab
+▁HE Y ▁HIS ▁UP @Hey_Hisab
+▁HE Y ▁HIS ▁APP @Hey_Hisab
+▁HE Y ▁HI ▁SA P @Hey_Hisab
+▁HI ▁HIS A B @Hey_Hisab
+▁HE Y ▁HI ▁SO B @Hey_Hisab
+▁HE Y ▁IS ▁UP @Hey_Hisab
+▁HE ▁HIS A B @Hey_Hisab
+▁HE L LO ▁HIS A B @Hello_Hisab
+▁HE L LO ▁HI S A B @Hello_Hisab
+▁HE L LO ▁HI ▁SA B @Hello_Hisab
+▁HE L O ▁HIS A B @Hello_Hisab
+▁HE LL O ▁HIS A B @Hello_Hisab
+▁HE L LO ▁HIS ▁UP @Hello_Hisab
+▁HE L LO ▁HIS ▁APP @Hello_Hisab
+▁HA L LO ▁HIS A B @Hello_Hisab
+▁HIS A B @Hisab
+▁HI S A B @Hisab
+▁HI ▁SA B @Hisab
+▁HE ▁SA B @Hisab
+▁HIS ▁UP @Hisab
+▁HIS ▁APP @Hisab
+▁HI ▁SA P @Hisab
+▁HE ▁IS ▁UP @Hisab
+▁HI ▁SU B @Hisab
+▁HE ▁SU B @Hisab
+▁HI ▁SO B @Hisab
+▁IS A B @Hisab
