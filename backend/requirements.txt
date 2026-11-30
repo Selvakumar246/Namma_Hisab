@@ -1,5 +1,6 @@
+aiohttp>=3.10
+python-dotenv
 livekit-agents>=0.8.0
 livekit-plugins-groq
 livekit-plugins-openai
 livekit-plugins-silero
-python-dotenv
